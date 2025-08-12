@@ -3,7 +3,7 @@ name: pre-commit
 on: [push, pull_request]
 jobs:
   pre-commit-check:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Set up and update uv
